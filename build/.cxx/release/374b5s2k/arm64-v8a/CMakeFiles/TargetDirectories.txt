@@ -1,0 +1,2 @@
+C:/Users/Utente/Downloads/cronometro/build/.cxx/release/374b5s2k/arm64-v8a/CMakeFiles/edit_cache.dir
+C:/Users/Utente/Downloads/cronometro/build/.cxx/release/374b5s2k/arm64-v8a/CMakeFiles/rebuild_cache.dir
